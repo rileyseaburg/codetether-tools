@@ -1,1 +1,19 @@
+# macOS
 .DS_Store
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# CodeTether agent session state (local-only)
+.codetether-agent/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
